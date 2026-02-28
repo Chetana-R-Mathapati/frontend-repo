@@ -1,0 +1,128 @@
+/* remove default browser spacing */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* base typography */
+body, #root {
+  font-family: "Roboto", Arial, sans-serif;
+  color: #0B3D91;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* layout fix */
+.dashboard-container {
+  display: flex;
+  background: #F7F8F0;
+  min-height: 100vh;
+}
+
+/* main content next to sidebar */
+
+/* mobile view */
+@media (max-width: 768px) {
+  .dashboard-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+}
+
+/* dashboard grid panels (use MUI Grid; keep simple wrapper) */
+.dashboard-grid {
+  width: 100%;
+}
+
+.dashboard-inner {
+  width: 100%;
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-content .panel {
+  padding: 16px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 1px 6px rgba(16,24,40,0.08) !important;
+  background: linear-gradient(180deg,#0b3248 0%, #072233 100%) !important;
+  color: #ffffff !important;
+  font-family: "Roboto", Arial, sans-serif !important;
+  font-size: 14px ;
+  text-align: center;
+}
+
+.dashboard-content .panel--accent {
+  background: linear-gradient(180deg,#0b3d91 0%, #08306b 100%) !important;
+  color: #fff !important;
+  font-family: "Roboto", Arial, sans-serif !important;
+}
+
+/* size helpers */
+.panel--large { height: 250px;width:320px }
+.panel--medium { height: 250px;width:400px }
+.panel--small { height: 200px; }
+
+/* unique colors for different panel types */
+.dashboard-content .panel--overview {
+  background: linear-gradient(180deg, #1e4d7b 0%, #0f2f4a 100%) !important;
+}
+
+.dashboard-content .panel--map {
+  background: linear-gradient(180deg, #d64545 0%, #a83333 100%) !important;
+}
+
+.dashboard-content .panel--trend {
+  background: linear-gradient(180deg, #2a5a3a 0%, #1a3828 100%) !important;
+}
+
+.dashboard-content .panel--capacity {
+  background: linear-gradient(180deg, #6b4e71 0%, #4a3552 100%) !important;
+}
+
+.dashboard-content .panel--vaccination {
+  background: linear-gradient(180deg, #8b7a47 0%, #5d5532 100%) !important;
+}
+
+.dashboard-content .panel--simulation {
+  background: linear-gradient(180deg, #c9812e 0%, #8b5a1a 100%) !important;
+}
+
+.dashboard-content .panel--probability {
+  background: linear-gradient(180deg, #3a6b7b 0%, #254555 100%) !important;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 1px 4px rgba(16,24,40,0.08);
+}
+
+.panel--accent {
+  background: linear-gradient(180deg,#0b3d91 0%, #08306b 100%);
+  color: #fff;
+  height:400px;
+  width:400px;
+  margin-top: 40px;
+}
+
+.panel-title {
+  font-weight: 700;
+  font-size: 16px;
+  color: inherit;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+.panel-placeholder {
+  height: 140px;
+  border-radius: 6px;
+  background: linear-gradient(90deg,#0e3a50,#0b2e3f);
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid { gap: 12px; }
+}

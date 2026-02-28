@@ -1,0 +1,59 @@
+.news-container {
+  margin-left: 240px;
+  padding: 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.news-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.news-form input,
+.news-form textarea,
+.news-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.news-form button {
+  background: #0C2C55;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.news-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+
+.news-card.High {
+  border-left: 6px solid red;
+}
+
+.news-card.Medium {
+  border-left: 6px solid orange;
+}
+
+.news-card.Low {
+  border-left: 6px solid green;
+}
+
+.severity {
+  font-weight: bold;
+}
